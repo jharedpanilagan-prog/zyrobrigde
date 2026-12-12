@@ -1,0 +1,14 @@
+name: zyrobrigde
+version: '${version}'
+main: dev.zyrobrigde.ZyroBrigde
+api-version: '1.21'
+author: Jhared
+description: Connects the SKCrates Special Sell Axe to DonutSell chest pricing and payouts.
+folia-supported: false
+depend: [DonutSell]
+softdepend: [SKCrates, Vault]
+
+permissions:
+  zyrobrigde.use:
+    description: Use the Special Sell Axe to sell chest contents.
+    default: true
