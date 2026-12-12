@@ -1,0 +1,6 @@
+messages:
+  no-permission: "&cYou don't have permission to use the Special Sell Axe."
+  no-economy: "&cChest selling is unavailable: DonutSell must have a working Vault economy hook."
+  no-items: "&eThis chest has no sellable items."
+  sold: "&aSold &f%items% &aitem stack(s) from the chest for &6$%money%&a."
+  error: "&cThe chest could not be sold. Nothing was removed."
